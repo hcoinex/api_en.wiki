@@ -1,6 +1,6 @@
-### 1. /api/oms/v1/common/tickers    
+### 1. Get hcoin currency quotes
 
-Get hcoin currency quotes
+/api/oms/v1/common/tickers    
 
 Example	
 **Get** https://www.hcoin.com/api/oms/v1/common/tickers	
@@ -48,9 +48,11 @@ Example
 	change: quote change
 ```
 
-### 2. /api/oms/v1/common/depth   
+### 2. Get the depth of the hcoin currency market
 
-Get the depth of the hcoin currency market
+/api/oms/v1/common/depth   
+
+
 
 Example	
 **Get** https://www.hcoin.com/api/oms/v1/common/depth?symbol=btc_usdt
@@ -86,9 +88,11 @@ Example
 ```
 	
 
-### 3. /api/oms/v1/ac/trades   
+### 3. Get hcoin currency transaction information  
 
-Get hcoin currency transaction information  
+/api/oms/v1/ac/trades   
+
+
 
 Example	
 **Get** https://www.hcoin.com/api/oms/v1/ac/trades?symbol=btc_usdt&since=1378088
@@ -142,9 +146,11 @@ Example
 ```
 	
 
-### 4.  /api/oms/v1/ac/kline   
+### 4.  Get the coin-to-k line data of hcoin 
 
-Get the coin-to-k line data of hcoin 
+/api/oms/v1/ac/kline   
+
+
 
 Example	
 **Get**  https://www.hcoin.com/api/oms/v1/ac/kline?type=15min&symbol=btc_usdt&size=1000
@@ -193,9 +199,10 @@ Example
 |size|	int|	No|	Number of returned|
 
 
-### 5. Get /api/oms/v1/ac/exchangeInfo   
+### 5. transaction currency pair information 
 
-transaction currency pair information 
+/api/oms/v1/ac/exchangeInfo  
+
 
 Example	
 **Get**  https://www.hcoin.com/api/oms/v1/ac/exchangeInfo
@@ -242,9 +249,9 @@ Example
 }
 ```
 
-### 6.  /api/oms/v1/common/count   
+### 6. Get hcoinToken circulation and destruction    
 
-Get hcoinToken circulation and destruction    
+ /api/oms/v1/common/count   
 
 Example	
 **Get** https://www.hcoin.com/api/oms/v1/common/count
