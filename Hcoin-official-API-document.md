@@ -15,7 +15,7 @@
 
 Welcome to Hcoin API document for developers.
 
-This document provides instructions on how to use APIs related to account management, market information, trading functions among others in spot trading.
+This document provides instructions on how to use APIs related to market information.
 
 Market API provides market data that are accessible to the public. 
 
