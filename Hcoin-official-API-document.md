@@ -7,7 +7,7 @@
    + <a href="#api1">1.hcoin currency quotes</a>   
    + <a href="#api2">2.the depth of the hcoin currency market</a>   
    + <a href="#api3">3.hcoin currency transaction information </a>   
-   + <a href="#api4">4.the coin-to-k line data of hcoin</a>   
+   + <a href="#api4">4.the coin-to-kline data of hcoin</a>   
    + <a href="#api5">5.transaction currency pair information</a>
    + <a href="#api6">6.hcoinToken circulation and destruction</a>   
 
@@ -180,7 +180,7 @@ Example
 ```
 	
 
-### <a name="api4">4.  Get the coin-to-k line data of hcoin </a>
+### <a name="api4">4.  Get the coin-to-kline data of hcoin </a>
 
 /api/oms/v1/ac/kline   
 
