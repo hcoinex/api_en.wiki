@@ -11,9 +11,9 @@
    + <a href="#api5">5.transaction currency pair information</a>
    + <a href="#api6">6.hcoinToken circulation and destruction</a>   
 
-# <a name="jieshao">介绍</a>
+# <a name="jieshao">Introduction</a>
 
-Welcome to CoinMex API document for developers.
+Welcome to Hcoin API document for developers.
 
 This document provides instructions on how to use APIs related to account management, market information, trading functions among others in spot trading.
 
