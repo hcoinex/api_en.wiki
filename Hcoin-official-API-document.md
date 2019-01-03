@@ -1,9 +1,38 @@
+   Official Documentation for the Hcoin APIs and Streams ([简体中文版](https://github.com/hcoinex/api/wiki/HCoin%E4%BA%A4%E6%98%93%E6%89%80%E5%AE%98%E6%96%B9API%E6%96%87%E6%A1%A3))
+
+* <a href="#jieshao">Introduction</a>
+* <a href="#start">Getting Started</a>
+* <a href="#spot">Spot API Reference</a>
+* <a href="#spotapi">Spot Market API</a>   
+   + <a href="#api1">1.hcoin currency quotes</a>   
+   + <a href="#api2">2.the depth of the hcoin currency market</a>   
+   + <a href="#api3">3.hcoin currency transaction information </a>   
+   + <a href="#api4">4.the coin-to-k line data of hcoin</a>   
+   + <a href="#api5">5.transaction currency pair information</a>
+   + <a href="#api6">6.hcoinToken circulation and destruction</a>   
+
+# <a name="jieshao">介绍</a>
+
+Welcome to CoinMex API document for developers.
+
+This document provides instructions on how to use APIs related to account management, market information, trading functions among others in spot trading.
+
+Market API provides market data that are accessible to the public. 
+
+# <a name="start">Getting Started</a>
+
+REST, a.k.a Respresntational State Transfer, is an architectural style that defines a set of constraints and properties based on HTTP. REST is known for its clear structure, readability, standardization and scalability. Its advantages are as follows:
+   + Each URL represents one web resource in RESTful architecture;
+   + Acting as a representation of resources between client and server;
+   + Client is enabled to operate server-side resources with 4 HTTP requests - representational state transfer.
 
 
+# <a name="spot">Spot API Reference</a>
+
+## <a name="spotapi">Spot Market API</a>
 
 
-
-### 1. Get hcoin currency quotes
+### <a name="api1">1. Get hcoin currency quotes</a>
 
 /api/oms/v1/common/tickers    
 
@@ -53,7 +82,7 @@ Example
 	change: quote change
 ```
 
-### 2. Get the depth of the hcoin currency market
+### <a name="api2">2. Get the depth of the hcoin currency market</a>
 
 /api/oms/v1/common/depth   
 
@@ -93,7 +122,7 @@ Example
 ```
 	
 
-### 3. Get hcoin currency transaction information  
+### <a name="api3">3. Get hcoin currency transaction information  </a>
 
 /api/oms/v1/ac/trades   
 
@@ -151,7 +180,7 @@ Example
 ```
 	
 
-### 4.  Get the coin-to-k line data of hcoin 
+### <a name="api4">4.  Get the coin-to-k line data of hcoin </a>
 
 /api/oms/v1/ac/kline   
 
@@ -204,7 +233,7 @@ Example
 |size|	int|	No|	Number of returned|
 
 
-### 5. transaction currency pair information 
+### <a name="api5">5. transaction currency pair information </a>
 
 /api/oms/v1/ac/exchangeInfo  
 
@@ -254,7 +283,7 @@ Example
 }
 ```
 
-### 6. Get hcoinToken circulation and destruction    
+### <a name="api6">6. Get hcoinToken circulation and destruction   </a> 
 
  /api/oms/v1/common/count   
 
