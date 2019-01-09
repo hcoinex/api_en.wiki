@@ -33,14 +33,16 @@ REST, a.k.a Respresntational State Transfer, is an architectural style that defi
 
 
 ### <a name="api1">1. Get hcoin currency quotes</a>
+**/api/oms/v1/common/tickers**
 
-/api/oms/v1/common/tickers    
-
-Example	
-**Get** https://www.hcoin.com/api/oms/v1/common/tickers	
-
+HTTP Request  
+```
+       # Request
+       GET  https://www.hcoin.com/api/oms/v1/common/tickers	
+```
 		
 ```
+        # Response
 	{
 		"date":"1410431279",
 		ticker: [
@@ -85,14 +87,16 @@ Example
 
 ### <a name="api2">2. Get the depth of the hcoin currency market</a>
 
-/api/oms/v1/common/depth?symbol=&lt;symbol&gt;   
+**/api/oms/v1/common/depth?symbol=&lt;symbol&gt;**
 
+HTTP Request
 
-
-Example	
-**Get** https://www.hcoin.com/api/oms/v1/common/depth?symbol=btc_usdt
-	
 ```
+        # Request
+        GET https://www.hcoin.com/api/oms/v1/common/depth?symbol=btc_usdt
+```
+```
+        # Response
 	{
 		"asks": [
 			[0.07110844,2.530496],
@@ -126,15 +130,17 @@ Example
 
 ### <a name="api3">3. Get hcoin currency transaction information  </a>
 
-/api/oms/v1/ac/trades?symbol=&lt;symbol&gt;&since=&lt;since&gt;
+**/api/oms/v1/ac/trades?symbol=&lt;symbol&gt;&since=&lt;since&gt;**
 
+HTTP Request
 
-
-Example	
-**Get** https://www.hcoin.com/api/oms/v1/ac/trades?symbol=btc_usdt&since=1378088
-	
+```
+       # Request
+       GET https://www.hcoin.com/api/oms/v1/ac/trades?symbol=btc_usdt&since=1378088
+```	
 	
 ```
+        # Response
 	[
 		{
 			date: "1530346361",
@@ -163,6 +169,7 @@ Example
 	]
 ```
 
+
 #### Request parameter
 	
 |Name|	Type|	Required|	Description|
@@ -185,14 +192,18 @@ Example
 
 ### <a name="api4">4.  Get the coin-to-kline data of hcoin </a>
 
-/api/oms/v1/ac/kline?type=&lt;type&gt;&symbol=&lt;symbol&gt;&size=&lt;size&gt;
+**/api/oms/v1/ac/kline?type=&lt;type&gt;&symbol=&lt;symbol&gt;&size=&lt;size&gt;**
 
 
+Http Request
 
-Example	
-**Get**  https://www.hcoin.com/api/oms/v1/ac/kline?type=15min&symbol=btc_usdt&size=1000
+```
+   # Request 
+   GET  https://www.hcoin.com/api/oms/v1/ac/kline?type=15min&symbol=btc_usdt&size=1000
+```
        	
 ```
+   # Response
    [
        [
            1532655360000,
@@ -213,6 +224,7 @@ Example
    ]
 ```
 	
+
 
 	
 #### Request parameter
@@ -238,39 +250,43 @@ Example
 
 ### <a name="api5">5. transaction currency pair information </a>
 
-/api/oms/v1/ac/exchangeInfo  
+**/api/oms/v1/ac/exchangeInfo**
 
+HTTP Request
 
-Example	
-**Get**  https://www.hcoin.com/api/oms/v1/ac/exchangeInfo
+```
+    # Request
+    GET  https://www.hcoin.com/api/oms/v1/ac/exchangeInfo
+```
        
 ```
-[
-    {
-        "symbol":"btc_usdt",
-        "status":"trading",
-        "baseAsset":"btc",
-        "baseAssetPrecision":8,
-        "quoteAsset":"usdt",
-        "quoteAssetPrecision":8
-    },
-    {
-        "symbol":"eth_usdt",
-        "status":"trading",
-        "baseAsset":"eth",
-        "baseAssetPrecision":8,
-        "quoteAsset":"usdt",
-        "quoteAssetPrecision":8
-    },
-    {
-        "symbol":"eos_usdt",
-        "status":"trading",
-        "baseAsset":"eos",
-        "baseAssetPrecision":8,
-        "quoteAsset":"usdt",
-        "quoteAssetPrecision":8
-    }
-]	
+    # Response
+    [
+       {
+          "symbol":"btc_usdt",
+          "status":"trading",
+          "baseAsset":"btc",
+          "baseAssetPrecision":8,
+          "quoteAsset":"usdt",
+          "quoteAssetPrecision":8
+      },
+      {
+          "symbol":"eth_usdt",
+          "status":"trading",
+          "baseAsset":"eth",
+          "baseAssetPrecision":8,
+          "quoteAsset":"usdt",
+          "quoteAssetPrecision":8
+      },
+      {
+          "symbol":"eos_usdt",
+          "status":"trading",
+          "baseAsset":"eos",
+          "baseAssetPrecision":8,
+          "quoteAsset":"usdt",
+          "quoteAssetPrecision":8
+      }
+   ]	
 ```
        
 #### Return value description
@@ -289,21 +305,27 @@ Example
 
 ### <a name="api6">6. Get hcoinToken circulation and destruction   </a> 
 
- /api/oms/v1/common/count   
+ **/api/oms/v1/common/count**
 
-Example	
-**Get** https://www.hcoin.com/api/oms/v1/common/count
+HTTP Request
 
+```
+  # Request	
+  GET https://www.hcoin.com/api/oms/v1/common/count
+
+```
 		
 ```
-{
-    "circulation_num":9141279013,   
-    "destroy_num":1568440,          
-    "hold_num":4513,        	    
-    "total_num":166210984           
-    "total_supply":16000000000      
-}	
+  # Response
+  {
+      "circulation_num":9141279013,   
+      "destroy_num":1568440,          
+      "hold_num":4513,        	    
+      "total_num":166210984           
+      "total_supply":16000000000      
+  }	
 ```
+
 
        
 #### Return value description
