@@ -280,10 +280,10 @@ Example
   | Field | Description  |
   | :----- | :-----|
   | symbol| tradeing pair |
-  | status|  always trading of status  |
+  | status|  always 'trading'  |
   | baseAsset| base currency  |
   | baseAssetPrecision| percision of base currency  |
-  | quoteAsset|  quote currenct |
+  | quoteAsset|  quote currency |
   | quoteAssetPrecision|  percision of quote currency |
 	
 
