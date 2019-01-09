@@ -70,21 +70,22 @@ Example
 	
 #### Return value description	
 	
-```
-	date: time when returning data
-	symbol: trading pair
-	buy: best bid price
-	high: 24 hour high
-	last: last traded price
-	low: 24 hour low
-	sell: best ask price
-	vol: 24 hour trading volume of the base currency
-	change: quote change
-```
+	
+  | Field| Description  |
+  | :----- | :-----|
+  | date| time when returning data |
+  | symbol|  trading pair |
+  | buy|  best bid price |
+  | high|  24 hour high |
+  | last|  last traded price |
+  | low|  24 hour low |
+  | sell|  best ask price |
+  | vol|  24 hour trading volume of the base currency |
+  | change|  quote change|
 
 ### <a name="api2">2. Get the depth of the hcoin currency market</a>
 
-/api/oms/v1/common/depth   
+/api/oms/v1/common/depth?symbol=&lt;symbol&gt;   
 
 
 
@@ -110,21 +111,22 @@ Example
 	
   | Name  | Type  | Required  | Description  |
   | :----- | :-----| :-----| :-----|
-  | symbol| String| Yes| eth_btc|
-  | size| Integer| No| value: 1-200|
+  | symbol| String| Yes| trading pair. e.g.eth_btc|
+  | size| Integer| No| number of returned.  200 is max limit of value|
 
 	
-#### Return value description	
+#### Return value description
 	
-```
-    asks : ask depth
-    bids : bid depth
-```
 	
+  | Field| Description  |
+  | :----- | :-----|
+  | asks | depth of sellers |
+  | bids |  depth of buyers |
+
 
 ### <a name="api3">3. Get hcoin currency transaction information  </a>
 
-/api/oms/v1/ac/trades   
+/api/oms/v1/ac/trades?symbol=&lt;symbol&gt;&since=&lt;since&gt;
 
 
 
@@ -165,24 +167,25 @@ Example
 	
 |Name|	Type|	Required|	Description|
 | :----- | :-----   | :-----    | :-----   |
-|symbol|	String|	Yes|	ltc_btc|
+|symbol|	String|	Yes|	trading pair. e.g.:ltc_btc|
 |since|	Long|	No|	the returned data does not include the current tid value, and returns up to 60 data|
  	
 #### Return value description
+
 	
-```
-	date: trade date
-	date_ms: trade time
-	price: trade price
-	amount: trade amount
-	tid: transaction number
-	type: buy/sell
-```
+  | Field | Description  |
+  | :----- | :-----|
+  | date| trade date |
+  | date_ms|  trade time  |
+  | price|  trade price |
+  | amount|  trade amount |
+  | tid|  transaction number |
+  | type|  type of operation. e.g.buy/sell |
 	
 
 ### <a name="api4">4.  Get the coin-to-kline data of hcoin </a>
 
-/api/oms/v1/ac/kline   
+/api/oms/v1/ac/kline?type=<type>&symbol=&lt;symbol&gt;&size=&lt;size&gt;
 
 
 
@@ -210,18 +213,17 @@ Example
    ]
 ```
 	
-#### Return value description
+#### Return value description(from the top down)
+
+  | Field| Description  |
+  | :-----| :-----|
+  | time stamps| 1532655300000 |
+  | open price| 2370.16  |
+  | high price| 2380 |
+  | low price| 2352 |
+  | close price |  2367.37 |
+  | volume| 17259.83  |
 	
-```
-[
-      1532655300000,  time stamps
-      2370.16, open price
-      2380, high price
-      2352, low price
-      2367.37, close price 
-      17259.83 volume
-]
-```
 	
 #### Request parameter
 	
@@ -229,8 +231,8 @@ Example
 |Name|Type|Required|Description|
 | :----- | :-----   | :-----    | :-----   |
 |type|	String|	Yes|	K line time type（1min,3min,5min,15min,30min,1hour,2hour,4hour,6hour,12hour,day,3day,week）|
-|symbol|	String|	Yes|	btc_usdt|
-|size|	int|	No|	Number of returned|
+|symbol|	String|	Yes| trading pair. e.g.:btc_usdt|
+|size|	int|	No|	number of returned|
 
 
 ### <a name="api5">5. transaction currency pair information </a>
@@ -271,17 +273,18 @@ Example
 ```
        
 #### Return value description
+
+
 	
-```
-{
-        "symbol":"eos_usdt",      //trading pair
-        "status":"trading",      //always trading
-        "baseAsset":"eos",       
-        "baseAssetPrecision":8,  
-        "quoteAsset":"usdt",     
-        "quoteAssetPrecision":8  
-}
-```
+  | Field | Description  |
+  | :----- | :-----|
+  | symbol| tradeing pair |
+  | status|  always trading of status  |
+  | baseAsset| base currency  |
+  | baseAssetPrecision| percision of base currency  |
+  | quoteAsset|  quote currenct |
+  | quoteAssetPrecision|  percision of quote currency |
+	
 
 ### <a name="api6">6. Get hcoinToken circulation and destruction   </a> 
 
@@ -300,3 +303,15 @@ Example
     "total_supply":16000000000      
 }	
 ```
+
+       
+#### Return value description
+
+	
+  | Field | Description  |
+  | :----- | :-----|
+  | circulation_num| the amount of HCOIN currency in circulation |
+  | destroy_num|  The destruction amount of HCOIN currency in the last day|
+  | hold_num| The number of holding |
+  | total_num| the amount of HCOIN currency in destroyed  |
+  | total_supply|  the total amount of HCOIN currency |
