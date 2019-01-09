@@ -213,6 +213,17 @@ Example
    ]
 ```
 	
+
+	
+#### Request parameter
+	
+
+|Name|Type|Required|Description|
+| :----- | :-----   | :-----    | :-----   |
+|type|	String|	Yes|	K line time type（1min,3min,5min,15min,30min,1hour,2hour,4hour,6hour,12hour,day,3day,week）|
+|symbol|	String|	Yes| trading pair. e.g.btc_usdt|
+|size|	int|	No|	number of returned|
+
 #### Return value description(from the top down)
 
   | Field| Description  |
@@ -224,16 +235,6 @@ Example
   | close price |  2367.37 |
   | volume| 17259.83  |
 	
-	
-#### Request parameter
-	
-
-|Name|Type|Required|Description|
-| :----- | :-----   | :-----    | :-----   |
-|type|	String|	Yes|	K line time type（1min,3min,5min,15min,30min,1hour,2hour,4hour,6hour,12hour,day,3day,week）|
-|symbol|	String|	Yes| trading pair. e.g.:btc_usdt|
-|size|	int|	No|	number of returned|
-
 
 ### <a name="api5">5. transaction currency pair information </a>
 
