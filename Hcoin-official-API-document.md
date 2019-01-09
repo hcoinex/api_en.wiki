@@ -185,7 +185,7 @@ Example
 
 ### <a name="api4">4.  Get the coin-to-kline data of hcoin </a>
 
-/api/oms/v1/ac/kline?type=<type>&symbol=&lt;symbol&gt;&size=&lt;size&gt;
+/api/oms/v1/ac/kline?type=&lt;type&gt;&symbol=&lt;symbol&gt;&size=&lt;size&gt;
 
 
 
