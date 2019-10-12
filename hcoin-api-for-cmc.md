@@ -3,10 +3,11 @@
 * <a href="#jieshao">Introduction</a>
 * <a href="#start">Getting Started</a>
 * <a href="#api">API Reference</a>
-   + <a href="#api1">ENDPOINT 1 assets</a>   
-   + <a href="#api2">ENDPOINT 2 ticker</a>   
-   + <a href="#api3">ENDPOINT 3 orderbook</a>   
-   + <a href="#api4">ENDPOINT 4 trades</a>  
+   + <a href="#api0">ENDPOINT summary</a>
+   + <a href="#api1">ENDPOINT 2 assets</a>   
+   + <a href="#api2">ENDPOINT 3 ticker</a>   
+   + <a href="#api3">ENDPOINT 4 orderbook</a>   
+   + <a href="#api4">ENDPOINT 5 trades</a>  
 
 
 # <a name="jieshao">Introduction</a>
@@ -23,6 +24,66 @@ REST, a.k.a Respresntational State Transfer, is an architectural style that defi
 * Client is enabled to operate server-side resources with 4 HTTP requests - representational state transfer.
 
 ## <a name="api">API Reference</a>
+
+### <a name="api0">ENDPOINT summary</a>
+
+**Get /api/oms/v1/cmc/summary**
+
+**Overview of market data for all tickers**
+
+Sample Get https://www.hcoin.com/api/oms/v1/cmc/summary
+
+#### 
+```json
+
+{
+    "data": {
+	"BTC_USDT": {
+                "percentChange": "-0.0016",
+                "high24hr": "8402.83",
+                "last": "8330.77",
+                "highestBid": "8329.66",
+                "id": "1570865712",
+                "quoteVolume": "291758144.2475",
+                "baseVolume": "35021.75",
+                "isFrozen": "1",
+                "lowestAsk": "8331.08",
+                "low24hr": "8228.61"
+         }
+    },
+    "coins": {
+  	"BTC": {
+  		"name":"Bitcoin",
+  		"deposit":"ON",
+  		"withdraw":"ON"
+  	 }
+    }
+}
+
+```
+
+
+###
+Summary response descriptions
+
+| Name  | Type  | Status | Description |
+| :------------ |:---------------:| -----:|  -----|
+| id      | string | Recommended | Unique ID of kline|
+| last  | decimal | Recommended | last traded price|
+|high24hr  | decimal | Recommended | 24 hour high |
+|low24hr  | decimal | Recommended | 24 hour low|
+|highestBid  | decimal | Recommended | best bid price |
+|lowestAsk  | decimal | Recommended | best ask price|
+|quoteVolume  | decimal | Recommended | 24 hour quote volume of the base currency |
+|baseVolume  | decimal | Recommended | 24 hour base volume of the base currency |
+|percentChange  | decimal | Recommended | Percentage of increase |
+|isFrozen  | int | Recommended | Indicates if the market is currently enabled (1) or disabled (0). |
+
+| Name  | Type  | Status | Description |
+| :------------ |:---------------:| -----:|  -----|
+| name      | string | Recommended | Name of cryptocurrency|
+| deposit  | string | Recommended |Identifies whether deposits  are enabled or disabled.|
+|withdraw  | string | Recommended | Identifies whether withdraws are enabled or disabled.|
 
 ### <a name="api1">ENDPOINT 1</a>
 
